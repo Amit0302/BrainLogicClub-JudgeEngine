@@ -1,0 +1,25 @@
+# ===============================================
+# BLC Judge Engine - Properties (Template)
+# ===============================================
+# INSTRUCTIONS: Before running, rename this file to "application.properties"
+# and fill in the correct values for your environment.
+# ===============================================
+
+spring.application.name=JudgingEngine
+
+# --- Server Port ---
+# The port the judge engine will run on.
+server.port=1010
+
+# --- Main App URL ---
+# The URL of the main web application that this engine sends results back to.
+# For local development: http://localhost:1111
+main.app.url=http://localhost:1111
+
+# --- RabbitMQ Connection Details ---
+# For local development, these are usually the defaults.
+# For production, these will be the credentials for the server's RabbitMQ instance.
+spring.rabbitmq.host=localhost
+spring.rabbitmq.port=5672
+spring.rabbitmq.username=guest
+spring.rabbitmq.password=guest
